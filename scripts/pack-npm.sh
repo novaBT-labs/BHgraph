@@ -58,7 +58,7 @@ for archive in "${archives[@]}"; do
     node -e '
       const fs=require("fs");
       fs.writeFileSync(process.argv[1], JSON.stringify({
-        name: `bhgraph-${process.env.TARGET}`,
+        name: `@bharanidev/bhgraph-${process.env.TARGET}`,
         version: process.env.VERSION,
         description: `BHGraph self-contained bundle for ${process.env.TARGET}`,
         os: [process.env.OSV], cpu: [process.env.ARCHV],
@@ -67,7 +67,7 @@ for archive in "${archives[@]}"; do
       }, null, 2) + "\n");
     ' "$pkgdir/package.json"
   targets+=("$target")
-  echo "[pack-npm] bhgraph-${target}@${VERSION}"
+  echo "[pack-npm] @bharanidev/bhgraph-${target}@${VERSION}"
 done
 
 # Main shim package.
@@ -96,7 +96,7 @@ VERSION="$VERSION" TARGETS="${targets[*]}" \
     const fs=require("fs");
     const opt={};
     for (const t of process.env.TARGETS.split(/\s+/).filter(Boolean))
-      opt[`bhgraph-${t}`]=process.env.VERSION;
+      opt[`@bharanidev/bhgraph-${t}`]=process.env.VERSION;
     fs.writeFileSync(process.argv[1], JSON.stringify({
       name: "bhgraph",
       version: process.env.VERSION,

@@ -9,7 +9,7 @@
 //
 // The compiled library + its production dependencies (web-tree-sitter,
 // tree-sitter-wasms, …) ship INSIDE the per-platform bundle, at
-//   bhgraph-<platform>-<arch>/lib/dist/index.js
+//   @bharanidev/bhgraph-<platform>-<arch>/lib/dist/index.js
 // (with the deps in the sibling lib/node_modules). Re-exporting that bundle keeps
 // the main package thin — no second 50 MB copy of the grammars — while making the
 // SDK work in the consumer's process. Types are a separate concern: the main
@@ -28,7 +28,7 @@ var os = require('os');
 var fs = require('fs');
 
 var target = process.platform + '-' + process.arch; // e.g. darwin-arm64, linux-x64
-var pkg = 'bhgraph-' + target;
+var pkg = '@bharanidev/bhgraph-' + target;
 
 module.exports = require(resolveLibrary());
 

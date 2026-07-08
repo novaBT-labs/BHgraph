@@ -53,7 +53,7 @@ function writeFakeLib(libDistDir: string, sentinel: string): void {
 }
 
 function installPlatformPackage(root: string, sentinel: string): void {
-  const pkgRoot = path.join(root, 'node_modules', `bhgraph-${target}`);
+  const pkgRoot = path.join(root, 'node_modules', '@bharanidev', `bhgraph-${target}`);
   writeFakeLib(path.join(pkgRoot, 'lib', 'dist'), sentinel);
   fs.writeFileSync(
     path.join(pkgRoot, 'package.json'),

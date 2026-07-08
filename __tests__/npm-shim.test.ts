@@ -100,7 +100,7 @@ describe('npm-shim windowsHide (#1092)', () => {
 describe.skipIf(isWindows)('npm-shim launcher', () => {
   it('runs the installed optional-dependency bundle without any download', async () => {
     const pkg = makePkg();
-    const platformPkg = path.join(pkg, 'node_modules', `bhgraph-${target}`);
+    const platformPkg = path.join(pkg, 'node_modules', '@bharanidev', `bhgraph-${target}`);
     writeLauncher(path.join(platformPkg, 'bin'));
     fs.writeFileSync(path.join(platformPkg, 'package.json'),
       JSON.stringify({ name: `bhgraph-${target}`, version: '9.9.9-test' }) + '\n');
@@ -176,7 +176,7 @@ describe.skipIf(isWindows)('npm-shim launcher', () => {
   // startup. The shim's own parent here is the vitest runner (a real live pid).
   it('threads BHGRAPH_HOST_PPID to the bundled server (#1185)', async () => {
     const pkg = makePkg();
-    const platformPkg = path.join(pkg, 'node_modules', `bhgraph-${target}`);
+    const platformPkg = path.join(pkg, 'node_modules', '@bharanidev', `bhgraph-${target}`);
     writeHostPpidLauncher(path.join(platformPkg, 'bin'));
     fs.writeFileSync(path.join(platformPkg, 'package.json'),
       JSON.stringify({ name: `bhgraph-${target}`, version: '9.9.9-test' }) + '\n');
@@ -191,7 +191,7 @@ describe.skipIf(isWindows)('npm-shim launcher', () => {
 
   it('does not clobber an already-set BHGRAPH_HOST_PPID (#1185)', async () => {
     const pkg = makePkg();
-    const platformPkg = path.join(pkg, 'node_modules', `bhgraph-${target}`);
+    const platformPkg = path.join(pkg, 'node_modules', '@bharanidev', `bhgraph-${target}`);
     writeHostPpidLauncher(path.join(platformPkg, 'bin'));
     fs.writeFileSync(path.join(platformPkg, 'package.json'),
       JSON.stringify({ name: `bhgraph-${target}`, version: '9.9.9-test' }) + '\n');
