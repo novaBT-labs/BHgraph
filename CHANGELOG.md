@@ -18,5 +18,4 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Supports 20+ languages via tree-sitter, framework-aware resolution (Express, Laravel, Rails, FastAPI, Django, Flask, Spring, Gin, Axum, ASP.NET, Vapor, React Router, SvelteKit, Vue/Nuxt), and MCP tools (`bhgraph_explore`, `bhgraph_node`) for agent-driven code navigation.
 - Telemetry is disabled by default.
 
-BHgraph is based on the MIT-licensed CodeGraph by Colby Mchenry.
 [1.0.0]: https://github.com/BharanitharanKR/BHgraph/releases/tag/v1.0.0
