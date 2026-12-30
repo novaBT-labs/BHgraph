@@ -63,6 +63,7 @@ for archive in "${archives[@]}"; do
         description: `BHGraph self-contained bundle for ${process.env.TARGET}`,
         os: [process.env.OSV], cpu: [process.env.ARCHV],
         files: [process.env.NODEFILE, "lib", "bin"],
+        repository: { type: "git", url: "git+https://github.com/novaBT-labs/BHgraph.git" },
         license: "MIT"
       }, null, 2) + "\n");
     ' "$pkgdir/package.json"
@@ -110,6 +111,7 @@ VERSION="$VERSION" TARGETS="${targets[*]}" \
       },
       optionalDependencies: opt,
       files: ["npm-shim.js","npm-sdk.js","dist","README.md"],
+      repository: { type: "git", url: "git+https://github.com/novaBT-labs/BHgraph.git" },
       license: "MIT"
     }, null, 2) + "\n");
   ' "$NPM/main/package.json"

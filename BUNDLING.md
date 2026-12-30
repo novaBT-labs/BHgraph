@@ -62,7 +62,7 @@ linux/amd64`).
 [`.github/workflows/release.yml`](.github/workflows/release.yml) — manually
 triggered. Reads the version from `package.json`, builds every platform bundle on
 one runner, creates the GitHub Release (notes from `CHANGELOG.md`), and publishes
-the npm shim + per-platform packages. Requires the `NPM_TOKEN` repo secret.
+the npm shim + per-platform packages. Authenticates with npm trusted publishing (OIDC); no token secret.
 
 Still TODO:
 - **Code signing** — the main gap for "download & run": macOS Gatekeeper needs a
