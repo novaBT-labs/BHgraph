@@ -13,12 +13,17 @@ name: Release
 #   5. publishes the npm thin-installer (shim + per-platform packages).
 #
 # Before triggering: bump package.json. CHANGELOG.md entries can live under
-# `## [Unreleased]` — step 2 takes care of moving them. Set the NPM_TOKEN secret.
+# `## [Unreleased]` — step 2 takes care of moving them.
+#
+# npm auth is OIDC trusted publishing — no token. Every package this publishes
+# (`bhgraph` and each `@bharanidev/bhgraph-<target>`) must list this repo and
+# `release.yml` as its Trusted Publisher on npmjs.com.
 on:
   workflow_dispatch: {}
 
 permissions:
   contents: write   # create the GitHub Release + tag, push the CHANGELOG promote
+  id-token: write   # npm trusted publishing (OIDC)
 
 jobs:
   release:
@@ -145,9 +150,11 @@ jobs:
             gh release create "$TAG" release/bhgraph-* release/SHA256SUMS --title "$TAG" --notes-file notes.md
           fi
 
+      - name: Upgrade npm for trusted publishing
+        # OIDC publishing needs npm >= 11.5.1; Node 22 ships npm 10.
+        run: npm install -g npm@11
+
       - name: Publish to npm
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           V="${{ steps.ver.outputs.version }}"
           bash scripts/pack-npm.sh "$V"

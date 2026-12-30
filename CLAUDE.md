@@ -251,7 +251,7 @@ Once `package.json` is at the target version on `main`, trigger
 2. Runs `prepare-release.mjs <X.Y.Z>` → promotes `[Unreleased]` → `[X.Y.Z] - <today>` in `CHANGELOG.md`, appends the link reference, commits + pushes the move with `[skip ci]`.
 3. Builds every platform bundle on one runner, generates `SHA256SUMS`.
 4. Creates the GitHub Release with notes from the freshly-promoted `[X.Y.Z]` block.
-5. Publishes the npm shim + per-platform packages. Requires the `NPM_TOKEN` repo secret.
+5. Publishes the npm shim + per-platform packages. Authenticates with npm trusted publishing (OIDC); no token secret.
 
 **Do not run `npm publish`, `git push`, or `git tag` yourself** — these are
 publish actions on shared state. Write the files, hand the user the commands.
