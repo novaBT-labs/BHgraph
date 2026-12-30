@@ -15,7 +15,7 @@ After parsing, BHGraph resolves:
 
 ## Framework awareness
 
-BHGraph recognizes web-framework routing files and emits `route` nodes linked by `references` edges to their handler classes or functions — so querying the callers of a view or controller surfaces the URL pattern that binds it. See [Framework Routes](/bhgraph/guides/framework-routes/) for the full list of recognized frameworks.
+BHGraph recognizes web-framework routing files and emits `route` nodes linked by `references` edges to their handler classes or functions — so querying the callers of a view or controller surfaces the URL pattern that binds it. See [Framework Routes](/BHgraph/guides/framework-routes/) for the full list of recognized frameworks.
 
 ## Dynamic-dispatch coverage
 

@@ -44,8 +44,8 @@ bhgraph callees handleRequest      # what a function calls
 bhgraph impact AuthMiddleware      # what a change would affect
 ```
 
-These four each accept `--json` for machine-readable output. See the full [CLI reference](/bhgraph/reference/cli/).
+These four each accept `--json` for machine-readable output. See the full [CLI reference](/BHgraph/reference/cli/).
 
 ## Hand it to your agent
 
-With a `.bhgraph/` directory present and an agent configured (see [Installation](/bhgraph/getting-started/installation/)), your agent uses the [MCP tools](/bhgraph/reference/mcp-server/) automatically — no extra step.
+With a `.bhgraph/` directory present and an agent configured (see [Installation](/BHgraph/getting-started/installation/)), your agent uses the [MCP tools](/BHgraph/reference/mcp-server/) automatically — no extra step.

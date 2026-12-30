@@ -28,7 +28,7 @@ bhgraph version                 # Print the installed version (also -v, --versio
 bhgraph help [command]          # Show help, optionally for one command
 ```
 
-The MCP server (`bhgraph serve --mcp`) is launched automatically by your agent — you don't run it by hand. See [MCP Server](/bhgraph/reference/mcp-server/).
+The MCP server (`bhgraph serve --mcp`) is launched automatically by your agent — you don't run it by hand. See [MCP Server](/BHgraph/reference/mcp-server/).
 
 ## init, index, and sync
 
@@ -48,4 +48,4 @@ bhgraph impact AuthMiddleware --depth 3
 
 ## affected
 
-Traces import dependencies transitively to find which test files are affected by changed source files. See [Affected Tests in CI](/bhgraph/guides/affected-tests/) for options and a CI example.
+Traces import dependencies transitively to find which test files are affected by changed source files. See [Affected Tests in CI](/BHgraph/guides/affected-tests/) for options and a CI example.

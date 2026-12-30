@@ -16,7 +16,7 @@ The interactive installer auto-detects and configures each supported agent — w
 - **Antigravity IDE**
 - **Kiro**
 
-Run `npx bhgraph` and pick your agent(s); see [Installation](/bhgraph/getting-started/installation/) for the non-interactive flags.
+Run `npx bhgraph` and pick your agent(s); see [Installation](/BHgraph/getting-started/installation/) for the non-interactive flags.
 
 ## Manual setup
 

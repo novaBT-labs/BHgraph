@@ -11,10 +11,10 @@ No Node.js required — one command grabs the right build for your OS:
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/BharanitharanKR/BHgraph/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/novaBT-labs/BHgraph/main/install.sh | sh
 
 # Windows (PowerShell)
-irm https://raw.githubusercontent.com/BharanitharanKR/BHgraph/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/novaBT-labs/BHgraph/main/install.ps1 | iex
 ```
 
 Already have Node? `npm i -g bhgraph` works on any version. BHGraph bundles its own runtime — nothing to compile, no native build, works the same everywhere. The installer puts `bhgraph` on your `PATH` but doesn't change your current shell — open a new terminal before the next step.
@@ -36,4 +36,4 @@ bhgraph init
 
 `bhgraph init` creates the local `.bhgraph/` directory and builds the full graph in the same step — one command, done. Your agent will use BHGraph tools automatically when a `.bhgraph/` directory exists.
 
-Next: build [Your First Graph](/bhgraph/getting-started/your-first-graph/), or see the full [Installation](/bhgraph/getting-started/installation/) options.
+Next: build [Your First Graph](/BHgraph/getting-started/your-first-graph/), or see the full [Installation](/BHgraph/getting-started/installation/) options.

@@ -12,7 +12,7 @@ Follow [@getbhgraph](https://x.com/getbhgraph) on X for updates.
 
 **Surgical context · fewer tool calls · faster answers · 100% local**
 
-### [Documentation & Website →](https://BharanitharanKR.github.io/bhgraph/)
+### [Documentation & Website →](https://novabt-labs.github.io/BHgraph/)
 
 [![npm version](https://img.shields.io/npm/v/bhgraph.svg)](https://www.npmjs.com/package/bhgraph)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -340,7 +340,7 @@ agent writes src/Widget.ts
 
 The handful of cases where manual `bhgraph sync` makes sense: the watcher is disabled (sandboxed environments, or `BHGRAPH_NO_DAEMON=1`), or you're scripting against the index outside an agent session and want a pre-flight sync at the start of your script.
 
-→ Full deep-dive in [Guides → Indexing a Project](https://BharanitharanKR.github.io/bhgraph/guides/indexing/#stay-fresh-automatically).
+→ Full deep-dive in [Guides → Indexing a Project](https://novabt-labs.github.io/BHgraph/guides/indexing/#stay-fresh-automatically).
 
 </details>
 

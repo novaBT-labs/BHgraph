@@ -25,7 +25,7 @@ Everything goes into a local SQLite database (`.bhgraph/bhgraph.db`) with FTS5 f
 
 ## 3. Resolution
 
-After extraction, references are resolved: function calls → definitions, imports → source files, class inheritance, and framework-specific patterns. Some dynamic-dispatch boundaries (callbacks, observers, React re-render, JSX children) are bridged by synthesizers so flows connect end-to-end. See [Resolution & Frameworks](/bhgraph/core-concepts/resolution/).
+After extraction, references are resolved: function calls → definitions, imports → source files, class inheritance, and framework-specific patterns. Some dynamic-dispatch boundaries (callbacks, observers, React re-render, JSX children) are bridged by synthesizers so flows connect end-to-end. See [Resolution & Frameworks](/BHgraph/core-concepts/resolution/).
 
 ## 4. Auto-sync
 

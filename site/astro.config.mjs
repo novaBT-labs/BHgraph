@@ -2,11 +2,11 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-// Project page on GitHub Pages: https://BharanitharanKR.github.io/bhgraph/
-// `site` + `base` make every internal link resolve under the /bhgraph/ prefix.
+// Project page on GitHub Pages: https://novabt-labs.github.io/BHgraph/
+// `site` + `base` make every internal link resolve under the /BHgraph/ prefix.
 export default defineConfig({
-	site: 'https://BharanitharanKR.github.io',
-	base: '/bhgraph',
+	site: 'https://novabt-labs.github.io',
+	base: '/BHgraph',
 	integrations: [
 		starlight({
 			title: 'bhgraph',
@@ -26,7 +26,7 @@ export default defineConfig({
 				{
 					icon: 'github',
 					label: 'GitHub',
-					href: 'https://github.com/BharanitharanKR/BHgraph',
+					href: 'https://github.com/novaBT-labs/BHgraph',
 				},
 			],
 			customCss: [
